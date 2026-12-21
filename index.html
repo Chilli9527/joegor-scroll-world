@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>JoeGor — 從 4000 人到一套系統</title>
+  <meta name="description" content="Scroll to fly through the world of JoeGor — 4000 人, 一套 AI 系統。" />
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <style>
+    :root, .sw-root {
+      --sw-bg: #060b14;
+      --sw-ink: #e8f6ff;
+      --sw-ink-soft: #8fa6bd;
+      --sw-accent: #4fd6ff;
+      --sw-font-display: 'Helvetica Neue', 'PingFang TC', system-ui, sans-serif;
+      --sw-font-body: 'PingFang TC', system-ui, sans-serif;
+    }
+    html,body { margin:0; background:#060b14; }
+  </style>
+</head>
+<body>
+  <div id="top"></div>
+  <div id="world"></div>
+
+  <script src="assets/scrub-engine.js"></script>
+  <script>
+    mountScrollWorld(document.getElementById('world'), {
+      brand: { name: 'JOEGOR', href: '#top' },
+      cta: { label: '聯繫我們', href: '#finale' },
+      hint: 'scroll to fly in · 滾動飛入',
+      diveScroll: 1.3,
+      connScroll: 0.9,
+      nav: true,
+      atmosphere: true,
+      sections: [
+        {
+          id: 'sceneA', label: '4000 粒光',
+          still: 'assets/img/world.webp',
+          clip: 'assets/vid/dive1.mp4',
+          accent: '#4fd6ff',
+          eyebrow: '起點 · 4000 人',
+          title: '四千個人，四千粒光。',
+          body: '分散、忙碌、各自發亮。直到有人把它們連成一張圖。',
+          tags: ['4,000 People', 'One Vision', 'AI System'],
+        },
+        {
+          id: 'sceneB', label: 'AI 中樞',
+          still: 'assets/img/s2ext.webp',
+          clip: 'assets/vid/dive2.mp4',
+          accent: '#7c6cff',
+          eyebrow: '中樞 · AI 大腦',
+          title: '一套系統，看見全局。',
+          body: '數據流入、決策成形。指揮中樞讓每個判斷都有依據。',
+          tags: ['Real-time Data', 'Decision Core', 'Clarity'],
+        },
+        {
+          id: 'sceneC', label: '人機協作',
+          still: 'assets/img/s3ext.webp',
+          clip: 'assets/vid/dive3.mp4',
+          accent: '#5ef0c8',
+          eyebrow: '協作 · 人機網絡',
+          title: '人與 AI，同一張工作流。',
+          body: '每個人身邊都有一個智能節點。協作從此不再靠口傳。',
+          tags: ['Human + AI', 'Workflow', 'Connected'],
+        },
+        {
+          id: 'sceneD', label: '系統複製',
+          still: 'assets/img/s4ext.webp',
+          clip: 'assets/vid/dive4.mp4',
+          accent: '#ff9de2',
+          eyebrow: '放大 · 系統複製',
+          title: '一套打法，複製四千次。',
+          body: '最好的做法不再停留在一個人身上，而是變成整個組織的標準。',
+          tags: ['Scale', 'Replication', 'Efficiency'],
+        },
+        {
+          id: 'finale', label: '未來組織',
+          still: 'assets/img/s5ext.webp',
+          clip: 'assets/vid/dive5.mp4',
+          accent: '#4fd6ff',
+          eyebrow: '成果 · 未來組織',
+          title: 'JOE GOR — 從人到系統。',
+          body: '四千人的能量，收束成一台運轉中的機器。這就是未來組織。',
+          tags: ['Future Org', 'Systematized', 'Led by JoeGor'],
+          cta: { primary: { label: '聯繫我們', href: '#finale' } },
+        },
+      ],
+      connectors: [
+        'assets/vid/conn1.mp4',
+        'assets/vid/conn2.mp4',
+        'assets/vid/conn3.mp4',
+        'assets/vid/conn4.mp4',
+      ],
+    });
+  </script>
+</body>
+</html>
